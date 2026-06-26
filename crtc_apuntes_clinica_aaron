@@ -1,0 +1,28 @@
+# PROCESSING
+Nota: comenzamos contextualizando la programación como tal, ejemplo de processing
+
+## Tips
+
+Setup: correo una vez
+dos lugares muy importante
+- Importa que digo y donde lo digo
+void setup ()} crear
+void draw ()}
+
+Lauren Lee McCarning
+
+### Clínica de hoy 26-06-26
+
+P5js. <https://p5js.org/>
+ml5.js <https://ml5js.org/>
+
+Danza del bits 0 - 1
+
+Cada casilla humana del 0 al 99
+Con 3 bits se puede hacer 8
+En conclusión se ocupa 24 bits en total (muchos menos que los mail)
+- 8 cuan rojo
+- 8 cuan verde
+- 8 cuan 
+
+El orden es impotante
